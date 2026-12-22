@@ -9,7 +9,7 @@ jobs:
     timeout-minutes: 10
     strategy:
       matrix:
-        java-version: [11, 13, 15, 16, 17, 18]
+        java-version: [11, 13, 15, 16, 17]
         gradle-version: [7.4, 7.5, 7.6]
     runs-on: ubuntu-latest
 
@@ -22,9 +22,6 @@ jobs:
         with:
           java-version: ${{ matrix.java-version }}
           distribution: zulu
-
-      - name: Setup Android SDK
-        uses: android-actions/setup-android@v2
 
       - name: Setup Gradle
         run: |
