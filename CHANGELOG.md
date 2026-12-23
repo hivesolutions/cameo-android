@@ -15,6 +15,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 * Titles in the steps of the CI workflows
 * Java 18 removed from the continuous integration pipeline, as the Android plugin does not support it
+* Line endings of the files normalized to LF
 
 ### Fixed
 
